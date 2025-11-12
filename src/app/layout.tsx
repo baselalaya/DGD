@@ -19,10 +19,8 @@ export default function RootLayout({
   return (
     <html lang="en" className="dark">
       <body className={cn("font-sans antialiased", inter.variable)}>
-        <div className="ornament-before" />
         {children}
         <Toaster />
-        <div className="ornament-after" />
       </body>
     </html>
   );

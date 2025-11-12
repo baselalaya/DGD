@@ -133,32 +133,6 @@
     background-image: radial-gradient(circle, hsl(var(--brand-gold)) 0%, transparent 70%);
   }
   
-  .ornament-before, .ornament-after {
-    content: '';
-    position: fixed;
-    width: 200px;
-    height: 200px;
-    z-index: -1;
-    pointer-events: none;
-    opacity: 0.12;
-    background-color: hsl(var(--brand-gold));
-    -webkit-mask-repeat: no-repeat;
-    mask-repeat: no-repeat;
-  }
-  .ornament-before {
-    top: -40px;
-    left: -40px;
-    -webkit-mask-image: url(/ornament.svg);
-    mask-image: url(/ornament.svg);
-  }
-  .ornament-after {
-    bottom: -40px;
-    right: -40px;
-    transform: rotate(180deg);
-    -webkit-mask-image: url(/ornament.svg);
-    mask-image: url(/ornament.svg);
-  }
-
   .text-gold-shimmer {
     @apply relative text-gold;
   }
