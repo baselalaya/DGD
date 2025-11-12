@@ -22,13 +22,13 @@ export function Header() {
   return (
     <motion.header
       className={cn(
-        "sticky top-0 z-50 w-full transition-all duration-300",
+        "sticky top-0 z-[100] w-full transition-all duration-300",
         isScrolled ? 'py-2' : 'py-4'
       )}
       style={{
         backdropFilter: 'blur(16px)',
         WebkitBackdropFilter: 'blur(16px)',
-        backgroundColor: isScrolled ? 'hsl(var(--background) / 0.95)' : 'hsl(var(--background) / 0.75)',
+        backgroundColor: 'hsl(var(--background) / 0.85)',
       }}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
