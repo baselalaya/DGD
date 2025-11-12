@@ -1,7 +1,7 @@
 "use client";
 
 import Image from 'next/image';
-import { motion, useReducedMotion } from 'framer-motion';
+import { motion } from 'framer-motion';
 import { ArrowUpRight } from 'lucide-react';
 import { SectionHeading } from './SectionHeading';
 import { shopCards } from '@/lib/data';
@@ -9,8 +9,6 @@ import { getImage } from '@/lib/image-loader';
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from '@/components/ui/carousel';
 
 export function ShopCards() {
-  const shouldReduceMotion = useReducedMotion();
-
   const cardVariants = {
     initial: { opacity: 0, scale: 0.95 },
     inView: { 
@@ -22,17 +20,12 @@ export function ShopCards() {
 
   const imageVariants = {
     rest: { scale: 1.05 },
-    hover: { scale: 1.15 }
+    hover: { scale: 1.1 }
   };
   
-  const overlayVariants = {
-    rest: { opacity: 0 },
-    hover: { opacity: 1 }
-  };
-
-  const contentVariants = {
-    rest: { y: 10, opacity: 0 },
-    hover: { y: 0, opacity: 1, transition: { staggerChildren: 0.08, delayChildren: 0.1 } }
+  const iconVariants = {
+    rest: { rotate: 0 },
+    hover: { rotate: -45 }
   };
 
   return (
@@ -64,7 +57,7 @@ export function ShopCards() {
                     initial="rest"
                     whileHover="hover"
                     animate="rest"
-                    className="group relative rounded-lg overflow-hidden h-[500px] shadow-lg flex flex-col justify-end"
+                    className="group relative rounded-lg overflow-hidden h-[500px] shadow-lg"
                   >
                     <motion.div 
                       className="absolute inset-0"
@@ -79,23 +72,22 @@ export function ShopCards() {
                         sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                         data-ai-hint={imageData.imageHint}
                       />
+                      <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent" />
                     </motion.div>
-                    <motion.div
-                      className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"
-                      variants={overlayVariants}
-                      transition={{ duration: 0.5, ease: 'easeOut' }}
-                    />
-                    <motion.div
-                      className="relative p-8 text-white z-10"
-                      variants={contentVariants}
-                    >
-                      <motion.h3 variants={contentVariants} className="text-3xl font-bold">{card.title}</motion.h3>
-                      <motion.p variants={contentVariants} className="mt-2 text-primary">{card.description}</motion.p>
-                      <motion.div variants={contentVariants} className="mt-6 inline-flex items-center text-gold-200 font-semibold text-lg">
-                        Explore
-                        <ArrowUpRight className="ml-2 h-5 w-5 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" />
-                      </motion.div>
-                    </motion.div>
+                    
+                    <div className="relative p-8 text-white z-10 flex flex-col h-full justify-end">
+                      <h3 className="text-3xl font-bold">{card.title}</h3>
+                      <p className="mt-2 text-primary max-w-xs">{card.description}</p>
+                      <div className="mt-6">
+                        <motion.div
+                          className="inline-flex items-center justify-center h-14 w-14 rounded-full bg-gold/80 backdrop-blur-sm border border-gold-200/50 text-gold-200 group-hover:bg-gold transition-colors duration-300"
+                        >
+                          <motion.div variants={iconVariants}>
+                            <ArrowUpRight className="h-6 w-6" />
+                          </motion.div>
+                        </motion.div>
+                      </div>
+                    </div>
                   </motion.div>
                 </motion.div>
               </CarouselItem>
