@@ -1,5 +1,4 @@
 import ClientWrapper from './components/ClientWrapper';
-import { GoldTicker } from './components/GoldTicker';
 import { Header } from './components/Header';
 import { HeroCarousel } from './components/HeroCarousel';
 import { WhatsOnGrid } from './components/WhatsOnGrid';
@@ -13,7 +12,6 @@ import { AnimatedDiv } from './components/AnimatedDiv';
 export default function Home() {
   return (
     <ClientWrapper>
-      <GoldTicker />
       <Header />
       <main className="flex flex-col items-center overflow-x-hidden">
         <AnimatedDiv custom={0} className="w-full">

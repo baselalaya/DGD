@@ -2,10 +2,15 @@
 
 import Link from 'next/link';
 import { goldRate, utilityNavLinks } from '@/lib/data';
-import { TrendingUp, TrendingDown } from 'lucide-react';
+import { TrendingUp, TrendingDown, Search } from 'lucide-react';
 import { cn } from '@/lib/utils';
+import { Button } from '@/components/ui/button';
 
-export function GoldTicker() {
+export interface GoldTickerProps {
+  onSearchClick: () => void;
+}
+
+export function GoldTicker({ onSearchClick }: GoldTickerProps) {
   const isPositive = goldRate.change >= 0;
 
   return (
@@ -28,6 +33,10 @@ export function GoldTicker() {
               {link.text}
             </Link>
           ))}
+          <button onClick={onSearchClick} className="flex items-center hover:text-gold transition-colors" aria-label="Open search">
+            <Search className="h-4 w-4 mr-1" />
+            Search
+          </button>
         </div>
       </div>
     </div>

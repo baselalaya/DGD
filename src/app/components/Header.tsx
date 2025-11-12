@@ -7,9 +7,11 @@ import { cn } from '@/lib/utils';
 import { Logo } from './Logo';
 import { mainNavLinks } from '@/lib/data';
 import { Button } from '@/components/ui/button';
-import { Menu, X, Search } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { SearchOverlay } from './SearchOverlay';
+import type { GoldTickerProps } from './GoldTicker';
+import { GoldTicker } from './GoldTicker';
 
 export function Header() {
   const { scrollY } = useScroll();
@@ -23,6 +25,7 @@ export function Header() {
 
   return (
     <>
+      <GoldTicker onSearchClick={() => setIsSearchOpen(true)} />
       <header
         className={cn(
           "sticky top-0 z-50 w-full transition-all duration-300",
@@ -52,9 +55,6 @@ export function Header() {
             ))}
           </nav>
           <div className="hidden md:flex items-center gap-2">
-            <Button variant="ghost" size="icon" onClick={() => setIsSearchOpen(true)} aria-label="Open search">
-              <Search className="h-5 w-5" />
-            </Button>
             <Button>START A NEW BUSINESS</Button>
           </div>
 
