@@ -49,7 +49,7 @@ export function HeroCarousel() {
       <div className="absolute inset-0 flex flex-col justify-center items-center text-center text-white p-4">
         <div className="overflow-hidden">
           <motion.h1 
-            className="text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight text-white"
+            className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight text-white max-w-4xl"
             variants={titleVariants}
             initial="hidden"
             animate="visible"
@@ -58,7 +58,7 @@ export function HeroCarousel() {
           </motion.h1>
         </div>
         <motion.p 
-          className="mt-4 max-w-2xl text-lg md:text-xl text-white"
+          className="mt-6 max-w-xl text-lg md:text-xl text-white/90"
           variants={subtitleVariants}
           initial="hidden"
           animate="visible"
@@ -73,7 +73,7 @@ export function HeroCarousel() {
           <Button
             asChild
             size="lg"
-            className="mt-8 bg-primary text-primary-foreground hover:bg-primary/90 transition-all duration-300 shadow-lg hover:shadow-gold/30"
+            className="mt-8 bg-primary text-primary-foreground hover:bg-primary/90 transition-all duration-300 shadow-lg hover:shadow-primary/30"
           >
             <motion.a href="#">
               {slide.cta} <ArrowRight className="ml-2 h-5 w-5" />
