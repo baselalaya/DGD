@@ -26,9 +26,9 @@ export function Header() {
         isScrolled ? 'py-2' : 'py-4'
       )}
       style={{
-        backdropFilter: isScrolled ? 'blur(16px)' : 'blur(0px)',
-        WebkitBackdropFilter: isScrolled ? 'blur(16px)' : 'blur(0px)',
-        backgroundColor: isScrolled ? 'hsl(var(--background) / 0.75)' : 'hsl(var(--background) / 0)',
+        backdropFilter: 'blur(16px)',
+        WebkitBackdropFilter: 'blur(16px)',
+        backgroundColor: isScrolled ? 'hsl(var(--background) / 0.95)' : 'hsl(var(--background) / 0.75)',
       }}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
