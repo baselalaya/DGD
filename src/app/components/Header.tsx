@@ -30,6 +30,8 @@ export function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isSearchOpen, setIsSearchOpen] = useState(false);
+  const [openMenu, setOpenMenu] = useState<string | null>(null);
+
 
   useMotionValueEvent(scrollY, "change", (latest) => {
     setIsScrolled(latest > 50);
@@ -61,14 +63,17 @@ export function Header() {
           <nav className="hidden md:flex items-center gap-1">
             {mainNavLinks.map((link) =>
               link.submenu ? (
-                <DropdownMenu key={link.text}>
+                <DropdownMenu key={link.text} open={openMenu === link.text} onOpenChange={(isOpen) => setOpenMenu(isOpen ? link.text : null)}>
                   <DropdownMenuTrigger asChild>
-                    <button className="px-4 py-2 text-foreground/80 hover:text-foreground transition-colors relative group uppercase flex items-center gap-1">
+                    <button 
+                      onMouseEnter={() => setOpenMenu(link.text)}
+                      className="px-4 py-2 text-foreground/80 hover:text-foreground transition-colors relative group uppercase flex items-center gap-1"
+                    >
                       {link.text}
                       <ChevronDown className="h-4 w-4 transition-transform duration-200 group-data-[state=open]:rotate-180" />
                     </button>
                   </DropdownMenuTrigger>
-                  <DropdownMenuContent>
+                  <DropdownMenuContent onMouseLeave={() => setOpenMenu(null)} className="w-48">
                     {link.submenu.map((sublink) => (
                       <DropdownMenuItem key={sublink.text} asChild>
                         <Link href={sublink.href}>{sublink.text}</Link>
