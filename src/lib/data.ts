@@ -1,3 +1,4 @@
+
 export const goldRate = {
   value: 2390.17,
   change: -0.12,
@@ -94,6 +95,24 @@ export const shopCards = [
       alt: 'A collection of loose, sparkling diamonds and colorful gemstones on a black surface.',
     },
   },
+  {
+    id: 4,
+    title: 'Luxury Watches',
+    description: 'Timepieces that are as beautiful as they are precise.',
+    image: {
+      id: "watches",
+      alt: 'A collection of luxury watches on display.'
+    }
+  },
+  {
+    id: 5,
+    title: 'Gold Bullion',
+    description: 'Invest in the timeless value of pure gold bars and coins.',
+    image: {
+      id: "bullion",
+      alt: 'A stack of gold bullion bars.'
+    }
+  }
 ];
 
 export const stats = [
