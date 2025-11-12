@@ -152,10 +152,8 @@ export const footerLinks = {
 };
 
 export const utilityNavLinks = [
-    { text: 'Start a new business', href: '#' },
     { text: 'Opening Times', href: '#' },
     { text: 'Map', href: '#' },
-    { text: 'Search', href: '#', icon: Search },
 ]
 
 export const mainNavLinks = [
