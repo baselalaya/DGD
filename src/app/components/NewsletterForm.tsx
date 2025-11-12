@@ -65,7 +65,7 @@ export function NewsletterForm() {
           name="email"
           placeholder="Enter your email address"
           required
-          className="h-14 pl-6 pr-20 text-base border-2 border-border focus:border-gold focus:ring-gold"
+          className="h-14 pl-6 pr-20 text-base border-2 border-border/50 focus:border-gold focus:ring-gold"
           aria-label="Email for newsletter"
         />
         <SubmitButton />
