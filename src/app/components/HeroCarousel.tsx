@@ -47,18 +47,22 @@ export function HeroCarousel() {
       />
       <div className="absolute inset-0 bg-black/50" />
       <div className="absolute inset-0 flex flex-col justify-center items-center text-center text-white p-4">
-        <div className="overflow-hidden">
-          <motion.h1 
-            className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight text-white max-w-4xl"
-            variants={titleVariants}
-            initial="hidden"
-            animate="visible"
-          >
-            {slide.title}
-          </motion.h1>
-        </div>
+        <motion.h1 
+          className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight text-white max-w-4xl"
+          variants={titleVariants}
+          initial="hidden"
+          animate="visible"
+        >
+          {slide.title.map((line, index) => (
+            <span key={index} className="block overflow-hidden">
+              <motion.span className="block" variants={titleVariants}>
+                {line}
+              </motion.span>
+            </span>
+          ))}
+        </motion.h1>
         <motion.p 
-          className="mt-6 max-w-xl text-lg md:text-xl text-white/90"
+          className="mt-6 max-w-xl text-lg md:text-xl text-white"
           variants={subtitleVariants}
           initial="hidden"
           animate="visible"
