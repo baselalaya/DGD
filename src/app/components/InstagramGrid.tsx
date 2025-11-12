@@ -13,7 +13,7 @@ export function InstagramGrid() {
   return (
     <section className="flex flex-col items-center gap-8">
       <SectionHeading
-        title="Follow Our Journey"
+        title="Check out Gold District on Instagram"
         subtitle="Get a glimpse of the luxury and lifestyle at the Dubai Gold District."
       />
       <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-2 sm:gap-4 w-full">

@@ -114,20 +114,24 @@ export const instagramTiles = [
 ];
 
 export const footerLinks = {
-  about: [
-    { text: 'Our Story', href: '#' },
-    { text: 'Careers', href: '#' },
-    { text: 'Press', href: '#' },
+  discover: [
+    { text: 'Shop', href: '#' },
+    { text: 'Dine', href: '#' },
+    { text: 'Stay', href: '#' },
+    { text: 'Offers', href: '#' },
+    { text: 'Trade Tours', href: '#' },
   ],
-  services: [
-    { text: 'Bespoke Design', href: '#' },
-    { text: 'Valuations', href: '#' },
-    { text: 'Repairs', href: '#' },
+  support: [
+    { text: 'About Us', href: '#' },
+    { text: 'Contact Us', href: '#' },
+    { text: 'FAQs', href: '#' },
+    { text: 'Leasing', href: '#' },
+    { text: 'How to Get There', href: '#' },
   ],
   legal: [
+    { text: 'Cookies Policy', href: '#' },
     { text: 'Privacy Policy', href: '#' },
-    { text: 'Terms of Service', href: '#' },
-    { text: 'Cookie Policy', href: '#' },
+    { text: 'Terms & Conditions', href: '#' },
   ],
 };
 

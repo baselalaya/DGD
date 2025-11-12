@@ -56,8 +56,8 @@ export function NewsletterForm() {
   return (
     <motion.div ref={containerRef} className="flex flex-col items-center gap-8 w-full">
       <SectionHeading
-        title="Stay Golden"
-        subtitle="Subscribe to our newsletter for the latest news, offers, and events."
+        title="Sign up to our Newsletter"
+        subtitle="The Gold District is a dazzling marketplace known for its rich history, vibrant culture, and exceptional craftsmanship."
       />
       <form ref={formRef} action={formAction} className="w-full max-w-md relative">
         <Input

@@ -13,12 +13,14 @@ const socialIcons = [
 
 export function Footer() {
   return (
-    <footer className="w-full bg-bg-2 text-muted-foreground">
+    <footer className="w-full bg-bg-2 text-muted-foreground border-t border-gold/20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-          <div className="flex flex-col gap-4 items-start lg:col-span-1">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1fr] gap-8">
+          <div className="flex flex-col gap-4 items-start">
             <Logo />
-            <p className="text-sm">The world's most coveted treasure.</p>
+            <p className="text-sm max-w-sm">
+              A world-class destination where heritage meets luxury — explore Dubai’s iconic hub for gold, jewellery, and craftsmanship.
+            </p>
             <div className="flex gap-2 mt-2">
               {socialIcons.map((social) => (
                 <Link
@@ -32,17 +34,13 @@ export function Footer() {
               ))}
             </div>
           </div>
-          <div className="grid grid-cols-2 sm:grid-cols-3 gap-8 col-span-1 lg:col-span-2">
-            <FooterLinkColumn title="About Us" links={footerLinks.about} />
-            <FooterLinkColumn title="Services" links={footerLinks.services} />
-            <FooterLinkColumn title="Legal" links={footerLinks.legal} />
-          </div>
-          <div className="lg:justify-self-end">
-            <GoldRateCard />
-          </div>
+          <FooterLinkColumn title="Discover" links={footerLinks.discover} />
+          <FooterLinkColumn title="Help & Support" links={footerLinks.support} />
+          <FooterLinkColumn title="Legal & Privacy" links={footerLinks.legal} />
         </div>
-        <div className="mt-12 pt-8 border-t border-border/50 text-center text-sm">
+        <div className="mt-12 pt-8 border-t border-border/50 flex justify-between items-center text-center text-sm">
           <p>&copy; {new Date().getFullYear()} Dubai Gold District. All rights reserved.</p>
+          <GoldRateCard />
         </div>
       </div>
     </footer>
@@ -52,12 +50,13 @@ export function Footer() {
 function FooterLinkColumn({ title, links }: { title: string; links: { text: string; href: string }[] }) {
   return (
     <div>
-      <h3 className="font-semibold uppercase text-foreground mb-4">{title}</h3>
+      <h3 className="font-semibold uppercase text-gold mb-4">{title}</h3>
       <ul className="space-y-3">
         {links.map((link) => (
           <li key={link.text}>
-            <Link href={link.href} className="hover:text-gold transition-colors">
+            <Link href={link.href} className="relative text-foreground/80 hover:text-foreground transition-colors group">
               {link.text}
+              <span className="absolute bottom-0 left-0 w-full h-px bg-gold transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 ease-out" />
             </Link>
           </li>
         ))}
