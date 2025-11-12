@@ -4,19 +4,19 @@
 
 @layer base {
   :root {
-    --color-bg: #0c1218;
+    --color-bg: #253746;
     --color-bg-2: #111723;
     --color-text: #e9eef5;
     --color-muted: #9aa7b5;
-    --color-gold: #d6b36a;
+    --color-gold: #A48A66;
     --color-gold-200: #e8d7a8;
     --rad: 20px;
     --shadow: 0 10px 30px rgba(0,0,0,.25);
 
-    --background: 216 31% 8%;
+    --background: 208 31% 21%;
     --foreground: 213 33% 95%;
     --bg-2: 216 33% 10%;
-    --gold: 44 57% 63%;
+    --gold: 32 26% 52%;
     --gold-200: 45 56% 79%;
     
     --card: 216 33% 10%;
@@ -25,8 +25,8 @@
     --popover: 216 33% 10%;
     --popover-foreground: 213 33% 95%;
     
-    --primary: 44 57% 63%;
-    --primary-foreground: 216 31% 8%;
+    --primary: 32 26% 52%;
+    --primary-foreground: 208 31% 95%;
     
     --secondary: 216 33% 10%;
     --secondary-foreground: 213 33% 95%;
@@ -42,7 +42,7 @@
     
     --border: 212 14% 20%;
     --input: 212 14% 20%;
-    --ring: 44 57% 63%;
+    --ring: 32 26% 52%;
     
     --radius: 20px;
     
@@ -54,10 +54,10 @@
   }
 
   .dark {
-    --background: 216 31% 8%;
+    --background: 208 31% 21%;
     --foreground: 213 33% 95%;
     --bg-2: 216 33% 10%;
-    --gold: 44 57% 63%;
+    --gold: 32 26% 52%;
     --gold-200: 45 56% 79%;
     
     --card: 216 33% 10%;
@@ -66,8 +66,8 @@
     --popover: 216 33% 10%;
     --popover-foreground: 213 33% 95%;
     
-    --primary: 44 57% 63%;
-    --primary-foreground: 216 31% 8%;
+    --primary: 32 26% 52%;
+    --primary-foreground: 208 31% 95%;
     
     --secondary: 216 33% 10%;
     --secondary-foreground: 213 33% 95%;
@@ -83,7 +83,7 @@
     
     --border: 212 14% 20%;
     --input: 212 14% 20%;
-    --ring: 44 57% 63%;
+    --ring: 32 26% 52%;
 
     --chart-1: 220 70% 50%;
     --chart-2: 160 60% 45%;

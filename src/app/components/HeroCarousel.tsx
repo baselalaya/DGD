@@ -58,7 +58,7 @@ export function HeroCarousel() {
           </motion.h1>
         </div>
         <motion.p 
-          className="mt-4 max-w-2xl text-lg md:text-xl text-gold-200"
+          className="mt-4 max-w-2xl text-lg md:text-xl text-primary"
           variants={subtitleVariants}
           initial="hidden"
           animate="visible"
@@ -73,7 +73,7 @@ export function HeroCarousel() {
           <Button
             asChild
             size="lg"
-            className="mt-8 bg-gold text-primary-foreground hover:bg-gold-200 transition-all duration-300 shadow-lg hover:shadow-gold/30"
+            className="mt-8 bg-primary text-primary-foreground hover:bg-primary/90 transition-all duration-300 shadow-lg hover:shadow-gold/30"
           >
             <motion.a href="#" whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.98 }}>
               {slide.cta} <ArrowRight className="ml-2 h-5 w-5" />
