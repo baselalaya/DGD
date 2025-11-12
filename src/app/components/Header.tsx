@@ -7,10 +7,13 @@ import { cn } from '@/lib/utils';
 import { Logo } from './Logo';
 import { mainNavLinks } from '@/lib/data';
 import { Button } from '@/components/ui/button';
+import { Menu, X } from 'lucide-react';
+import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 
 export function Header() {
   const { scrollY } = useScroll();
   const [isScrolled, setIsScrolled] = useState(false);
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   useMotionValueEvent(scrollY, "change", (latest) => {
     setIsScrolled(latest > 50);
@@ -29,7 +32,7 @@ export function Header() {
       }}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
-        <Link href="/" aria-label="Dubai Gold District Home">
+        <Link href="/" aria-label="Dubai Gold District Home" onClick={() => setIsMobileMenuOpen(false)}>
           <motion.div
             animate={{ scale: isScrolled ? 0.92 : 1 }}
             transition={{ duration: 0.3 }}
@@ -45,7 +48,47 @@ export function Header() {
             </Link>
           ))}
         </nav>
-        <Button>Contact Us</Button>
+        <div className="hidden md:block">
+          <Button>Contact Us</Button>
+        </div>
+
+        <div className="md:hidden">
+          <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
+            <SheetTrigger asChild>
+              <Button variant="ghost" size="icon" aria-label="Open menu">
+                <Menu className="h-6 w-6" />
+              </Button>
+            </SheetTrigger>
+            <SheetContent side="right" className="w-[80vw] bg-background/90 backdrop-blur-xl">
+              <div className="flex flex-col h-full">
+                <div className="flex justify-between items-center mb-8">
+                  <Link href="/" aria-label="Dubai Gold District Home" onClick={() => setIsMobileMenuOpen(false)}>
+                      <Logo />
+                  </Link>
+                  <Button variant="ghost" size="icon" onClick={() => setIsMobileMenuOpen(false)} aria-label="Close menu">
+                    <X className="h-6 w-6" />
+                  </Button>
+                </div>
+
+                <nav className="flex flex-col gap-6 text-lg">
+                  {mainNavLinks.map((link) => (
+                    <Link
+                      key={link.text}
+                      href={link.href}
+                      onClick={() => setIsMobileMenuOpen(false)}
+                      className="text-foreground/80 hover:text-foreground transition-colors"
+                    >
+                      {link.text}
+                    </Link>
+                  ))}
+                </nav>
+                <div className="mt-auto">
+                    <Button className="w-full" size="lg">Contact Us</Button>
+                </div>
+              </div>
+            </SheetContent>
+          </Sheet>
+        </div>
       </div>
     </motion.header>
   );
