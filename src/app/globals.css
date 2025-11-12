@@ -4,13 +4,19 @@
 
 @layer base {
   :root {
-    --background: 210 25% 9%;
+    /* Brand Palette */
+    --brand-blue: 208 30% 21%;
+    --brand-blue-dark: 209 29% 16%;
+    --brand-gold: 38 25% 52%;
+
+    /* Theme Variables */
+    --background: var(--brand-blue);
     --foreground: 213 33% 95%;
     
     --bg-2: 216 33% 10%;
     
-    --gold: 45 56% 64%;
-    --gold-200: 45 56% 79%;
+    --gold: var(--brand-gold);
+    --gold-200: 38 25% 62%;
     
     --card: 216 33% 10%;
     --card-foreground: 213 33% 95%;
@@ -18,8 +24,8 @@
     --popover: 216 33% 10%;
     --popover-foreground: 213 33% 95%;
     
-    --primary: 45 56% 64%;
-    --primary-foreground: 35 26% 95%;
+    --primary: var(--brand-gold);
+    --primary-foreground: 210 30% 15%;
     
     --secondary: 216 33% 10%;
     --secondary-foreground: 213 33% 95%;
@@ -27,7 +33,7 @@
     --muted: 212 14% 66%;
     --muted-foreground: 213 33% 95%;
     
-    --accent: 45 56% 79%;
+    --accent: 38 25% 62%;
     --accent-foreground: 216 31% 8%;
     
     --destructive: 0 84.2% 60.2%;
@@ -35,7 +41,7 @@
     
     --border: 212 14% 20%;
     --input: 212 14% 20%;
-    --ring: 45 56% 64%;
+    --ring: var(--brand-gold);
     
     --radius: 20px;
     
@@ -47,13 +53,13 @@
   }
 
   .dark {
-    --background: 210 25% 9%;
+    --background: var(--brand-blue);
     --foreground: 213 33% 95%;
     
     --bg-2: 216 33% 10%;
     
-    --gold: 45 56% 64%;
-    --gold-200: 45 56% 79%;
+    --gold: var(--brand-gold);
+    --gold-200: 38 25% 62%;
     
     --card: 216 33% 10%;
     --card-foreground: 213 33% 95%;
@@ -61,8 +67,8 @@
     --popover: 216 33% 10%;
     --popover-foreground: 213 33% 95%;
     
-    --primary: 45 56% 64%;
-    --primary-foreground: 35 26% 95%;
+    --primary: var(--brand-gold);
+    --primary-foreground: 210 30% 15%;
     
     --secondary: 216 33% 10%;
     --secondary-foreground: 213 33% 95%;
@@ -70,7 +76,7 @@
     --muted: 212 14% 66%;
     --muted-foreground: 213 33% 95%;
     
-    --accent: 45 56% 79%;
+    --accent: 38 25% 62%;
     --accent-foreground: 216 31% 8%;
     
     --destructive: 0 62.8% 30.6%;
@@ -78,7 +84,7 @@
     
     --border: 212 14% 20%;
     --input: 212 14% 20%;
-    --ring: 45 56% 64%;
+    --ring: var(--brand-gold);
 
     --chart-1: 220 70% 50%;
     --chart-2: 160 60% 45%;
@@ -94,8 +100,8 @@
   }
   body {
     @apply text-foreground;
-    background-color: #0C1218;
-    background-image: linear-gradient(180deg, #0C1218 0%, #111723 100%);
+    background-color: hsl(var(--brand-blue));
+    background-image: linear-gradient(180deg, hsl(var(--brand-blue)) 0%, hsl(var(--brand-blue-dark)) 100%);
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     position: relative;
@@ -111,19 +117,45 @@
     border-radius: 50%;
     z-index: -1;
     pointer-events: none;
-    opacity: 0.1;
+    opacity: 0.08;
   }
-
+  
   body::before {
-    top: -200px;
-    left: -200px;
-    background-image: radial-gradient(circle, hsl(var(--gold)) 0%, transparent 70%);
+    top: -250px;
+    left: -250px;
+    background-image: radial-gradient(circle, hsl(var(--brand-gold)) 0%, transparent 70%);
   }
 
   body::after {
-    bottom: -200px;
-    right: -200px;
-    background-image: radial-gradient(circle, hsl(var(--gold)) 0%, transparent 70%);
+    bottom: -250px;
+    right: -250px;
+    background-image: radial-gradient(circle, hsl(var(--brand-gold)) 0%, transparent 70%);
+  }
+  
+  .ornament-before, .ornament-after {
+    content: '';
+    position: fixed;
+    width: 200px;
+    height: 200px;
+    z-index: -1;
+    pointer-events: none;
+    opacity: 0.12;
+    background-color: hsl(var(--brand-gold));
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+  }
+  .ornament-before {
+    top: -40px;
+    left: -40px;
+    -webkit-mask-image: url(/ornament.svg);
+    mask-image: url(/ornament.svg);
+  }
+  .ornament-after {
+    bottom: -40px;
+    right: -40px;
+    transform: rotate(180deg);
+    -webkit-mask-image: url(/ornament.svg);
+    mask-image: url(/ornament.svg);
   }
 
   .text-gold-shimmer {
