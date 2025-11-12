@@ -31,8 +31,8 @@ export function ShopCards() {
   return (
     <section className="flex flex-col gap-12">
       <SectionHeading
-        title="Discover Our Exquisite Selections"
-        subtitle="From bespoke creations to rare gems, find your next masterpiece."
+        title="Shop Timeless Elegance"
+        subtitle="Discover Dubai’s finest gold, diamond, and gemstone collections — where every piece reflects heritage, craftsmanship, and modern luxury."
       />
       <Carousel
         opts={{

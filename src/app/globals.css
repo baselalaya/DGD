@@ -4,12 +4,12 @@
 
 @layer base {
   :root {
-    --background: 208 31% 21%;
+    --background: 210 25% 9%;
     --foreground: 213 33% 95%;
     
     --bg-2: 216 33% 10%;
     
-    --gold: 32 26% 52%;
+    --gold: 45 56% 64%;
     --gold-200: 45 56% 79%;
     
     --card: 216 33% 10%;
@@ -18,7 +18,7 @@
     --popover: 216 33% 10%;
     --popover-foreground: 213 33% 95%;
     
-    --primary: 32 26% 52%;
+    --primary: 45 56% 64%;
     --primary-foreground: 35 26% 95%;
     
     --secondary: 216 33% 10%;
@@ -35,7 +35,7 @@
     
     --border: 212 14% 20%;
     --input: 212 14% 20%;
-    --ring: 32 26% 52%;
+    --ring: 45 56% 64%;
     
     --radius: 20px;
     
@@ -47,12 +47,12 @@
   }
 
   .dark {
-    --background: 208 31% 21%;
+    --background: 210 25% 9%;
     --foreground: 213 33% 95%;
     
     --bg-2: 216 33% 10%;
     
-    --gold: 32 26% 52%;
+    --gold: 45 56% 64%;
     --gold-200: 45 56% 79%;
     
     --card: 216 33% 10%;
@@ -61,7 +61,7 @@
     --popover: 216 33% 10%;
     --popover-foreground: 213 33% 95%;
     
-    --primary: 32 26% 52%;
+    --primary: 45 56% 64%;
     --primary-foreground: 35 26% 95%;
     
     --secondary: 216 33% 10%;
@@ -78,7 +78,7 @@
     
     --border: 212 14% 20%;
     --input: 212 14% 20%;
-    --ring: 32 26% 52%;
+    --ring: 45 56% 64%;
 
     --chart-1: 220 70% 50%;
     --chart-2: 160 60% 45%;
@@ -93,9 +93,37 @@
     @apply border-border;
   }
   body {
-    @apply bg-background text-foreground;
+    @apply text-foreground;
+    background-color: #0C1218;
+    background-image: linear-gradient(180deg, #0C1218 0%, #111723 100%);
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+    position: relative;
+    overflow-x: hidden;
+  }
+
+  body::before,
+  body::after {
+    content: '';
+    position: fixed;
+    width: 600px;
+    height: 600px;
+    border-radius: 50%;
+    z-index: -1;
+    pointer-events: none;
+    opacity: 0.1;
+  }
+
+  body::before {
+    top: -200px;
+    left: -200px;
+    background-image: radial-gradient(circle, hsl(var(--gold)) 0%, transparent 70%);
+  }
+
+  body::after {
+    bottom: -200px;
+    right: -200px;
+    background-image: radial-gradient(circle, hsl(var(--gold)) 0%, transparent 70%);
   }
 
   .text-gold-shimmer {

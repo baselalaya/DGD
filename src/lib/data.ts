@@ -72,7 +72,7 @@ export const shopCards = [
     title: 'GOLD WATCH COLLECTION',
     description: 'Timepieces that are as beautiful as they are precise.',
     image: {
-      id: "watches",
+      id: "gold-watches",
       alt: 'A collection of luxury watches on display.'
     }
   },
