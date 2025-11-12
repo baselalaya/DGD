@@ -9,11 +9,19 @@ export function HeroCarousel() {
   const shouldReduceMotion = useReducedMotion();
   const slide = heroSlides[0]; // Using the first slide for content
 
-  const titleVariants = {
-    hidden: { y: "100%" },
+  const titleContainerVariants = {
+    hidden: {},
+    visible: { 
+      transition: { staggerChildren: 0.1 }
+    }
+  };
+
+  const titleLineVariants = {
+    hidden: { y: "100%", opacity: 0 },
     visible: { 
       y: 0,
-      transition: { duration: 0.8, ease: [0.22, 1, 0.36, 1], staggerChildren: 0.1 }
+      opacity: 1,
+      transition: { duration: 0.8, ease: [0.22, 1, 0.36, 1] }
     }
   };
 
@@ -49,13 +57,13 @@ export function HeroCarousel() {
       <div className="absolute inset-0 flex flex-col justify-center items-center text-center text-white p-4">
         <motion.h1 
           className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight text-white max-w-4xl"
-          variants={titleVariants}
+          variants={titleContainerVariants}
           initial="hidden"
           animate="visible"
         >
           {slide.title.map((line, index) => (
-            <span key={index} className="block overflow-hidden">
-              <motion.span className="block" variants={titleVariants}>
+            <span key={index} className="block">
+              <motion.span className="block" variants={titleLineVariants}>
                 {line}
               </motion.span>
             </span>
