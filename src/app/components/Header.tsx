@@ -7,8 +7,20 @@ import { cn } from '@/lib/utils';
 import { Logo } from './Logo';
 import { mainNavLinks } from '@/lib/data';
 import { Button } from '@/components/ui/button';
-import { Menu, X } from 'lucide-react';
+import { ChevronDown, Menu, X } from 'lucide-react';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu"
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@/components/ui/accordion"
 import { SearchOverlay } from './SearchOverlay';
 import type { GoldTickerProps } from './GoldTicker';
 import { GoldTicker } from './GoldTicker';
@@ -47,12 +59,34 @@ export function Header() {
             </motion.div>
           </Link>
           <nav className="hidden md:flex items-center gap-1">
-            {mainNavLinks.map((link) => (
-              <Link key={link.text} href={link.href} className="px-4 py-2 text-foreground/80 hover:text-foreground transition-colors relative group uppercase">
-                {link.text}
-                <span className="absolute bottom-0 left-0 w-full h-0.5 bg-gold transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 ease-out" />
-              </Link>
-            ))}
+            {mainNavLinks.map((link) =>
+              link.submenu ? (
+                <DropdownMenu key={link.text}>
+                  <DropdownMenuTrigger asChild>
+                    <button className="px-4 py-2 text-foreground/80 hover:text-foreground transition-colors relative group uppercase flex items-center gap-1">
+                      {link.text}
+                      <ChevronDown className="h-4 w-4 transition-transform duration-200 group-data-[state=open]:rotate-180" />
+                    </button>
+                  </DropdownMenuTrigger>
+                  <DropdownMenuContent>
+                    {link.submenu.map((sublink) => (
+                      <DropdownMenuItem key={sublink.text} asChild>
+                        <Link href={sublink.href}>{sublink.text}</Link>
+                      </DropdownMenuItem>
+                    ))}
+                  </DropdownMenuContent>
+                </DropdownMenu>
+              ) : (
+                <Link
+                  key={link.text}
+                  href={link.href}
+                  className="px-4 py-2 text-foreground/80 hover:text-foreground transition-colors relative group uppercase"
+                >
+                  {link.text}
+                  <span className="absolute bottom-0 left-0 w-full h-0.5 bg-gold transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 ease-out" />
+                </Link>
+              )
+            )}
           </nav>
           <div className="hidden md:flex items-center gap-2">
             <Button>START A NEW BUSINESS</Button>
@@ -76,18 +110,42 @@ export function Header() {
                     </Button>
                   </div>
 
-                  <nav className="flex flex-col gap-6 text-lg">
-                    {mainNavLinks.map((link) => (
-                      <Link
-                        key={link.text}
-                        href={link.href}
-                        onClick={() => setIsMobileMenuOpen(false)}
-                        className="text-foreground/80 hover:text-foreground transition-colors uppercase"
-                      >
-                        {link.text}
-                      </Link>
-                    ))}
-                     <button onClick={() => { setIsSearchOpen(true); setIsMobileMenuOpen(false); }} className="text-foreground/80 hover:text-foreground transition-colors text-left uppercase">Search</button>
+                  <nav className="flex flex-col gap-2 text-lg">
+                    <Accordion type="multiple" className="w-full">
+                      {mainNavLinks.map((link) =>
+                        link.submenu ? (
+                          <AccordionItem value={link.text} key={link.text}>
+                            <AccordionTrigger className="text-foreground/80 hover:text-foreground transition-colors uppercase text-lg py-3">
+                              {link.text}
+                            </AccordionTrigger>
+                            <AccordionContent>
+                              <div className="flex flex-col gap-3 pl-4 pt-2">
+                                {link.submenu.map((sublink) => (
+                                  <Link
+                                    key={sublink.text}
+                                    href={sublink.href}
+                                    onClick={() => setIsMobileMenuOpen(false)}
+                                    className="text-foreground/60 hover:text-foreground transition-colors text-base"
+                                  >
+                                    {sublink.text}
+                                  </Link>
+                                ))}
+                              </div>
+                            </AccordionContent>
+                          </AccordionItem>
+                        ) : (
+                          <Link
+                            key={link.text}
+                            href={link.href}
+                            onClick={() => setIsMobileMenuOpen(false)}
+                            className="block py-3 text-foreground/80 hover:text-foreground transition-colors uppercase"
+                          >
+                            {link.text}
+                          </Link>
+                        )
+                      )}
+                    </Accordion>
+                    <button onClick={() => { setIsSearchOpen(true); setIsMobileMenuOpen(false); }} className="py-3 text-foreground/80 hover:text-foreground transition-colors text-left uppercase text-lg">Search</button>
                   </nav>
                   <div className="mt-auto">
                       <Button className="w-full" size="lg">START A NEW BUSINESS</Button>

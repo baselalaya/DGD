@@ -5,42 +5,42 @@
 @layer base {
   :root {
     /* Brand Palette */
-    --brand-blue: 208 30% 21%;
-    --brand-blue-dark: 209 29% 16%;
-    --brand-gold: 38 25% 52%;
+    --brand-blue: 212 29% 21%;
+    --brand-blue-dark: 211 29% 16%;
+    --brand-gold: 41 26% 51%;
 
     /* Theme Variables */
     --background: transparent;
-    --foreground: 213 33% 95%;
+    --foreground: 220 20% 97%;
     
     --bg-2: 216 33% 10%;
     
     --gold: var(--brand-gold);
-    --gold-200: 38 25% 62%;
+    --gold-200: 41 26% 61%;
     
     --card: transparent;
-    --card-foreground: 213 33% 95%;
+    --card-foreground: 220 20% 97%;
     
     --popover: 216 33% 10%;
-    --popover-foreground: 213 33% 95%;
+    --popover-foreground: 220 20% 97%;
     
     --primary: var(--brand-gold);
-    --primary-foreground: 213 33% 95%;
+    --primary-foreground: 220 20% 97%;
     
     --secondary: 216 33% 10%;
-    --secondary-foreground: 213 33% 95%;
+    --secondary-foreground: 220 20% 97%;
 
-    --muted: 212 14% 66%;
-    --muted-foreground: 213 33% 95%;
+    --muted: 215 14% 66%;
+    --muted-foreground: 220 20% 97%;
     
-    --accent: 38 25% 62%;
+    --accent: 41 26% 61%;
     --accent-foreground: 216 31% 8%;
     
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
     
-    --border: 212 14% 20%;
-    --input: 212 14% 20%;
+    --border: 215 14% 20%;
+    --input: 215 14% 20%;
     --ring: var(--brand-gold);
     
     --radius: 20px;
@@ -54,36 +54,36 @@
 
   .dark {
     --background: transparent;
-    --foreground: 213 33% 95%;
+    --foreground: 220 20% 97%;
     
     --bg-2: 216 33% 10%;
     
     --gold: var(--brand-gold);
-    --gold-200: 38 25% 62%;
+    --gold-200: 41 26% 61%;
     
     --card: transparent;
-    --card-foreground: 213 33% 95%;
+    --card-foreground: 220 20% 97%;
     
     --popover: 216 33% 10%;
-    --popover-foreground: 213 33% 95%;
+    --popover-foreground: 220 20% 97%;
     
     --primary: var(--brand-gold);
-    --primary-foreground: 213 33% 95%;
+    --primary-foreground: 220 20% 97%;
     
     --secondary: 216 33% 10%;
-    --secondary-foreground: 213 33% 95%;
+    --secondary-foreground: 220 20% 97%;
 
-    --muted: 212 14% 66%;
-    --muted-foreground: 213 33% 95%;
+    --muted: 215 14% 66%;
+    --muted-foreground: 220 20% 97%;
     
-    --accent: 38 25% 62%;
+    --accent: 41 26% 61%;
     --accent-foreground: 216 31% 8%;
     
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 0 0% 98%;
     
-    --border: 212 14% 20%;
-    --input: 212 14% 20%;
+    --border: 215 14% 20%;
+    --input: 215 14% 20%;
     --ring: var(--brand-gold);
 
     --chart-1: 220 70% 50%;
@@ -157,5 +157,13 @@
         0%, 100% { transform: translateX(0); }
         10%, 30%, 50%, 70%, 90% { transform: translateX(-5px); }
         20%, 40%, 60%, 80% { transform: translateX(5px); }
+    }
+    
+    [data-radix-collection-item]:not([data-state='open']) > [data-radix-accordion-trigger] > svg {
+      transform: rotate(0deg);
+    }
+    
+    [data-radix-collection-item][data-state='open'] > [data-radix-accordion-trigger] > svg {
+        transform: rotate(180deg);
     }
 }

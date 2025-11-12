@@ -141,9 +141,25 @@ export const utilityNavLinks = [
 ]
 
 export const mainNavLinks = [
-    { text: 'Shop', href: '#' },
-    { text: 'Dine', href: '#' },
-    { text: 'Stay', href: '#' },
-    { text: 'What\'s On', href: '#' },
-    { text: 'Visit', href: '#' },
-]
+  { text: 'Shop', href: '#' },
+  { text: 'Dine', href: '#' },
+  { text: 'Stay', href: '#' },
+  {
+    text: 'Explore',
+    submenu: [
+      { text: 'Offers', href: '#' },
+      { text: 'Hidden Gems', href: '#' },
+      { text: 'Parking Information', href: '#' },
+      { text: 'Directions', href: '#' },
+    ],
+  },
+  {
+    text: 'More',
+    submenu: [
+      { text: 'Deira Bay', href: '#' },
+      { text: 'Leasing', href: '#' },
+      { text: 'Trade Tours', href: '#' },
+      { text: 'Contact Us', href: '#' },
+    ],
+  },
+];
