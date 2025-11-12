@@ -25,7 +25,7 @@ export function StatsStrip() {
     <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
       <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
         <div className="flex justify-center">
-          <div className="bg-background/50 rounded-lg p-8 shadow-lg max-w-sm w-full border border-border">
+          <div className="bg-background rounded-lg p-8 shadow-lg max-w-sm w-full border border-border">
             <div className="flex flex-col items-center text-center">
               <Image src="/tripadvisor.svg" alt="TripAdvisor Logo" width={200} height={150} className='p-2' />
               <div className="flex mt-4">
