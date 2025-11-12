@@ -52,7 +52,7 @@ export function Footer() {
 function FooterLinkColumn({ title, links }: { title: string; links: { text: string; href: string }[] }) {
   return (
     <div>
-      <h3 className="font-semibold text-foreground mb-4">{title}</h3>
+      <h3 className="font-semibold uppercase text-foreground mb-4">{title}</h3>
       <ul className="space-y-3">
         {links.map((link) => (
           <li key={link.text}>

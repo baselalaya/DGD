@@ -49,7 +49,7 @@ export function WhatsOnGrid() {
               whileHover="hover"
               viewport={{ once: true, amount: 0.3 }}
             >
-              <Card className="bg-transparent border-0 shadow-none rounded-lg overflow-hidden">
+              <Card className="bg-transparent border-0 shadow-none rounded-lg overflow-visible">
                 <CardContent className="p-0">
                   <Link href={card.href} className="group block relative">
                     <motion.div
@@ -68,7 +68,7 @@ export function WhatsOnGrid() {
                       <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent" />
                     </motion.div>
                     <div className="absolute bottom-0 left-0 right-0 p-6">
-                      <h3 className="text-2xl font-semibold text-white">{card.title}</h3>
+                      <h3 className="text-2xl font-semibold uppercase text-white">{card.title}</h3>
                       <div className="flex items-center text-gold font-semibold pt-1 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                         <span>Discover Now</span>
                         <ArrowUpRight className="ml-1 h-5 w-5" />

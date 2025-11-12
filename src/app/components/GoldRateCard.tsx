@@ -7,7 +7,7 @@ export function GoldRateCard() {
 
   return (
     <div className="bg-background/50 rounded-lg p-4 w-full sm:w-auto">
-      <p className="text-sm text-muted-foreground mb-1">Today's Gold Rate (24K)</p>
+      <p className="text-sm uppercase text-muted-foreground mb-1">Today's Gold Rate (24K)</p>
       <p className="text-2xl font-bold text-foreground">${goldRate.value.toFixed(2)}</p>
       <div className={cn(
         "flex items-center text-sm mt-1",

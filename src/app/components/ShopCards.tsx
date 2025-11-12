@@ -76,7 +76,7 @@ export function ShopCards() {
                     </motion.div>
                     
                     <div className="relative p-8 text-white z-10 flex flex-col h-full justify-end">
-                      <h3 className="text-3xl font-bold">{card.title}</h3>
+                      <h3 className="text-3xl font-bold uppercase">{card.title}</h3>
                       <p className="mt-2 text-white max-w-xs">{card.description}</p>
                     </div>
                   </motion.div>
