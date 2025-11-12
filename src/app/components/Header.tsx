@@ -67,7 +67,7 @@ export function Header() {
                   <DropdownMenuTrigger asChild>
                     <button 
                       onMouseEnter={() => setOpenMenu(link.text)}
-                      className="px-4 py-2 text-foreground/80 hover:text-foreground transition-colors relative group uppercase flex items-center gap-1"
+                      className="px-4 py-2 text-foreground/80 hover:text-foreground transition-colors relative group uppercase flex items-center gap-1 outline-none"
                     >
                       {link.text}
                       <ChevronDown className="h-4 w-4 transition-transform duration-200 group-data-[state=open]:rotate-180" />
