@@ -30,11 +30,6 @@ export function WhatsOnGrid() {
     hover: { scale: 1.05 }
   };
 
-  const captionVariants = {
-    rest: { y: "100%" },
-    hover: { y: 0 }
-  };
-
   return (
     <section className="flex flex-col gap-12">
       <SectionHeading
@@ -72,17 +67,12 @@ export function WhatsOnGrid() {
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent" />
                     </motion.div>
-                    <div className="absolute bottom-0 left-0 right-0 p-6 overflow-hidden">
-                      <motion.div
-                        variants={captionVariants}
-                        transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
-                      >
-                         <h3 className="text-2xl font-semibold text-white -translate-y-[100%]">{card.title}</h3>
-                         <div className="flex items-center text-gold font-semibold pt-1">
-                           <span>Discover Now</span>
-                           <ArrowUpRight className="ml-1 h-5 w-5" />
-                         </div>
-                      </motion.div>
+                    <div className="absolute bottom-0 left-0 right-0 p-6">
+                      <h3 className="text-2xl font-semibold text-white">{card.title}</h3>
+                      <div className="flex items-center text-gold font-semibold pt-1 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <span>Discover Now</span>
+                        <ArrowUpRight className="ml-1 h-5 w-5" />
+                      </div>
                     </div>
                   </Link>
                 </CardContent>

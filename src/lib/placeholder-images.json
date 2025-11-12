@@ -21,19 +21,19 @@
     {
       "id": "offers",
       "description": "jewelry advertisement",
-      "imageUrl": "/offers.jpg",
+      "imageUrl": "/offers.png",
       "imageHint": "jewelry ad"
     },
     {
       "id": "dine",
       "description": "fine dining",
-      "imageUrl": "/dine.jpg",
+      "imageUrl": "/dine.jpeg",
       "imageHint": "fine dining"
     },
     {
       "id": "stay",
       "description": "luxury hotel",
-      "imageUrl": "/stay.jpg",
+      "imageUrl": "/stay.webp",
       "imageHint": "luxury hotel"
     },
     {
