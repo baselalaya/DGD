@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Facebook, Instagram, Twitter, Youtube } from 'lucide-react';
+import { Facebook, Instagram, X, Youtube } from 'lucide-react';
 import { footerLinks } from '@/lib/data';
 import { Logo } from './Logo';
 import { GoldRateCard } from './GoldRateCard';
@@ -7,7 +7,7 @@ import { GoldRateCard } from './GoldRateCard';
 const socialIcons = [
   { icon: <Instagram size={20} />, href: '#', name: 'Instagram' },
   { icon: <Facebook size={20} />, href: '#', name: 'Facebook' },
-  { icon: <Twitter size={20} />, href: '#', name: 'Twitter' },
+  { icon: <X size={20} />, href: '#', name: 'X' },
   { icon: <Youtube size={20} />, href: '#', name: 'Youtube' },
 ];
 
