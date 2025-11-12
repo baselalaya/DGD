@@ -4,6 +4,7 @@ import { motion, useReducedMotion } from 'framer-motion';
 import { heroSlides } from '@/lib/data';
 import { Button } from '@/components/ui/button';
 import { ArrowRight } from 'lucide-react';
+import { GeometricPattern } from './GeometricPattern';
 
 export function HeroCarousel() {
   const shouldReduceMotion = useReducedMotion();
@@ -54,6 +55,7 @@ export function HeroCarousel() {
         className="absolute top-0 left-0 w-full h-full object-cover -z-10"
       />
       <div className="absolute inset-0 bg-black/50" />
+      <GeometricPattern />
       <div className="absolute inset-0 flex flex-col justify-center items-center text-center text-white p-4">
         <motion.h1 
           className="text-4xl md:text-5xl lg:text-7xl font-bold uppercase tracking-tight text-white max-w-4xl"
