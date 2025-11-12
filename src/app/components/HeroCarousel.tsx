@@ -75,7 +75,7 @@ export function HeroCarousel() {
             size="lg"
             className="mt-8 bg-primary text-primary-foreground hover:bg-primary/90 transition-all duration-300 shadow-lg hover:shadow-gold/30"
           >
-            <motion.a href="#" whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.98 }}>
+            <motion.a href="#">
               {slide.cta} <ArrowRight className="ml-2 h-5 w-5" />
             </motion.a>
           </Button>
