@@ -21,85 +21,85 @@
     {
       "id": "offers",
       "description": "jewelry advertisement",
-      "imageUrl": "/offers.png",
+      "imageUrl": "https://images.unsplash.com/photo-1614606139674-30196557bac1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxqZXdlbHJ5JTIwYWR8ZW58MHx8fHwxNzYyOTIxMDQzfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "jewelry ad"
     },
     {
       "id": "dine",
       "description": "fine dining",
-      "imageUrl": "/dine.jpeg",
+      "imageUrl": "https://images.unsplash.com/photo-1623073284788-0d846f75e329?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZmluZSUyMGRpbmluZ3xlbnwwfHx8fDE3NjI4OTUzNjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "fine dining"
     },
     {
       "id": "stay",
       "description": "luxury hotel",
-      "imageUrl": "/stay.webp",
+      "imageUrl": "https://images.unsplash.com/photo-1630587148265-761cbd139043?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsdXh1cnklMjBob3RlbHxlbnwwfHx8fDE3NjI4OTM1NDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "luxury hotel"
     },
     {
       "id": "bespoke",
       "description": "custom ring",
-      "imageUrl": "/5_result.webp",
+      "imageUrl": "https://images.unsplash.com/photo-1594300788674-7ed656a8d6d7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjdXN0b20lMjByaW5nfGVufDB8fHx8MTc2MjkyMTA0M3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "custom ring"
     },
     {
       "id": "collections",
       "description": "gold necklace",
-      "imageUrl": "/1_result.webp",
+      "imageUrl": "https://images.unsplash.com/photo-1600862754152-80a263dd564f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxnb2xkJTIwbmVja2xhY2V8ZW58MHx8fHwxNzYyODU1MDUyfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "gold necklace"
     },
     {
       "id": "gems",
       "description": "diamonds gemstones",
-      "imageUrl": "/2_result(1).webp",
+      "imageUrl": "https://images.unsplash.com/photo-1602751584549-44d0f48236a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxkaWFtb25kcyUyMGdlbXN0b25lc3xlbnwwfHx8fDE3NjI5MjEwNDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "diamonds gemstones"
     },
     {
       "id": "watches",
       "description": "luxury watch",
-      "imageUrl": "/watch.jpg",
+      "imageUrl": "https://images.unsplash.com/photo-1548171916-c0dea7f94ca6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bHV4dXJ5JTIwd2F0Y2h8ZW58MHx8fHwxNzYyOTIxNzM4fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "luxury watch"
     },
     {
       "id": "gold-watches",
       "description": "gold bullion",
-      "imageUrl": "/4_result.webp",
+      "imageUrl": "https://images.unsplash.com/photo-1691404801714-07dab9c4dbce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxnb2xkJTIwYnVsbGlvbnxlbnwwfHx8fDE3NjI5MzI1MTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "gold bullion"
     },
     {
       "id": "ig1",
       "description": "gold bracelet",
-      "imageUrl": "/ig1.jpg",
+      "imageUrl": "https://images.unsplash.com/photo-1689397136362-dce64e557fcc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxnb2xkJTIwYnJhY2VsZXR8ZW58MHx8fHwxNzYyOTIxMDQzfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "gold bracelet"
     },
     {
       "id": "ig2",
       "description": "diamond ring",
-      "imageUrl": "/ig2.jpg",
+      "imageUrl": "https://images.unsplash.com/photo-1607703829739-c05b7beddf60?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxkaWFtb25kJTIwcmluZ3xlbnwwfHx8fDE3NjI5MTIzMzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "diamond ring"
     },
     {
       "id": "ig3",
       "description": "gold earrings",
-      "imageUrl": "/ig3.jpg",
+      "imageUrl": "https://images.unsplash.com/photo-1608508644127-ba99d7732fee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxnb2xkJTIwZWFycmluZ3N8ZW58MHx8fHwxNzYyODI1NjI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "gold earrings"
     },
     {
       "id": "ig4",
       "description": "gold souk",
-      "imageUrl": "/ig4.jpg",
+      "imageUrl": "https://images.unsplash.com/photo-1545873692-64145c8c42ed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Z29sZCUyMHNvdWt8ZW58MHx8fHwxNzYyOTIxMDQzfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "gold souk"
     },
     {
       "id": "ig5",
       "description": "cafe coffee",
-      "imageUrl": "/ig5.jpg",
+      "imageUrl": "https://images.unsplash.com/photo-1542372147193-a7aca54189cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYWZlJTIwY29mZmVlfGVufDB8fHx8MTc2MjkyMTA0M3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "cafe coffee"
     },
     {
       "id": "ig6",
       "description": "architecture detail",
-      "imageUrl": "/ig6.jpg",
+      "imageUrl": "https://images.unsplash.com/photo-1603430212350-6db9c4e85b3a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhcmNoaXRlY3R1cmUlMjBkZXRhaWx8ZW58MHx8fHwxNzYyOTE3Mjc3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "architecture detail"
     }
   ]

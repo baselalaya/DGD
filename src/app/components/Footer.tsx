@@ -19,7 +19,7 @@ export function Footer() {
           <div className="flex flex-col gap-4 items-start">
             <Logo />
             <p className="text-sm max-w-sm">
-              A world-class destination where heritage meets luxury — explore Dubai’s iconic hub for gold, jewellery, and craftsmanship.
+            The Gold District is more than a marketplace—it’s a historical gem that has many facets. Located in the heart of Old Dubai, it’s a thriving community where traders, artisans, tenants and visitors connect to celebrate craftsmanship that is centuries-old.
             </p>
             <div className="flex gap-2 mt-2">
               {socialIcons.map((social) => (
@@ -38,9 +38,8 @@ export function Footer() {
           <FooterLinkColumn title="Help & Support" links={footerLinks.support} />
           <FooterLinkColumn title="Legal & Privacy" links={footerLinks.legal} />
         </div>
-        <div className="mt-12 pt-8 border-t border-border/50 flex justify-between items-center text-center text-sm">
+        <div className="mt-12 pt-8 border-t border-border/50 flex justify-center items-center text-center text-sm">
           <p>&copy; {new Date().getFullYear()} Dubai Gold District. All rights reserved.</p>
-          <GoldRateCard />
         </div>
       </div>
     </footer>
