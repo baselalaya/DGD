@@ -49,7 +49,7 @@ export function Header() {
           ))}
         </nav>
         <div className="hidden md:block">
-          <Button>Contact Us</Button>
+          <Button>START A NEW BUSINESS</Button>
         </div>
 
         <div className="md:hidden">
@@ -83,7 +83,7 @@ export function Header() {
                   ))}
                 </nav>
                 <div className="mt-auto">
-                    <Button className="w-full" size="lg">Contact Us</Button>
+                    <Button className="w-full" size="lg">START A NEW BUSINESS</Button>
                 </div>
               </div>
             </SheetContent>
