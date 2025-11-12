@@ -48,7 +48,7 @@ export function Header() {
           </Link>
           <nav className="hidden md:flex items-center gap-1">
             {mainNavLinks.map((link) => (
-              <Link key={link.text} href={link.href} className="px-4 py-2 text-foreground/80 hover:text-foreground transition-colors relative group">
+              <Link key={link.text} href={link.href} className="px-4 py-2 text-foreground/80 hover:text-foreground transition-colors relative group uppercase">
                 {link.text}
                 <span className="absolute bottom-0 left-0 w-full h-0.5 bg-gold transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 ease-out" />
               </Link>
@@ -82,12 +82,12 @@ export function Header() {
                         key={link.text}
                         href={link.href}
                         onClick={() => setIsMobileMenuOpen(false)}
-                        className="text-foreground/80 hover:text-foreground transition-colors"
+                        className="text-foreground/80 hover:text-foreground transition-colors uppercase"
                       >
                         {link.text}
                       </Link>
                     ))}
-                     <button onClick={() => { setIsSearchOpen(true); setIsMobileMenuOpen(false); }} className="text-foreground/80 hover:text-foreground transition-colors text-left">Search</button>
+                     <button onClick={() => { setIsSearchOpen(true); setIsMobileMenuOpen(false); }} className="text-foreground/80 hover:text-foreground transition-colors text-left uppercase">Search</button>
                   </nav>
                   <div className="mt-auto">
                       <Button className="w-full" size="lg">START A NEW BUSINESS</Button>
