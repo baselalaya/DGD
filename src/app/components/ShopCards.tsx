@@ -77,16 +77,7 @@ export function ShopCards() {
                     
                     <div className="relative p-8 text-white z-10 flex flex-col h-full justify-end">
                       <h3 className="text-3xl font-bold">{card.title}</h3>
-                      <p className="mt-2 text-primary max-w-xs">{card.description}</p>
-                      <div className="mt-6">
-                        <motion.div
-                          className="inline-flex items-center justify-center h-14 w-14 rounded-full bg-gold/80 backdrop-blur-sm border border-gold-200/50 text-gold-200 group-hover:bg-gold transition-colors duration-300"
-                        >
-                          <motion.div variants={iconVariants}>
-                            <ArrowUpRight className="h-6 w-6" />
-                          </motion.div>
-                        </motion.div>
-                      </div>
+                      <p className="mt-2 text-white max-w-xs">{card.description}</p>
                     </div>
                   </motion.div>
                 </motion.div>
