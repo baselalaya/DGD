@@ -7,8 +7,8 @@ export function Logo({ className }: { className?: string }) {
       <Image 
         src="https://dubaigolddistrict.com/themes/custom/dgd_theme/images/resources/logo.svg" 
         alt="Dubai Gold District Logo"
-        width={40}
-        height={40}
+        width={180}
+        height={45}
         className="text-gold"
       />
     </div>
