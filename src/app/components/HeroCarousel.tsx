@@ -58,7 +58,7 @@ export function HeroCarousel() {
           </motion.h1>
         </div>
         <motion.p 
-          className="mt-4 max-w-2xl text-lg md:text-xl text-primary"
+          className="mt-4 max-w-2xl text-lg md:text-xl text-white"
           variants={subtitleVariants}
           initial="hidden"
           animate="visible"
