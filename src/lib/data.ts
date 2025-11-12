@@ -1,3 +1,4 @@
+import { Search } from "lucide-react";
 
 export const goldRate = {
   value: 2390.17,
@@ -154,6 +155,7 @@ export const utilityNavLinks = [
     { text: 'Start a new business', href: '#' },
     { text: 'Opening Times', href: '#' },
     { text: 'Map', href: '#' },
+    { text: 'Search', href: '#', icon: Search },
 ]
 
 export const mainNavLinks = [
