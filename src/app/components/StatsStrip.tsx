@@ -26,20 +26,16 @@ export function StatsStrip() {
       <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
         <div className="flex justify-center">
           <div className="bg-background/50 rounded-lg p-8 shadow-lg max-w-sm w-full border border-border">
-            <div className="flex items-center gap-4">
-              <Image src="/tripadvisor.svg" alt="TripAdvisor Logo" width={50} height={50} className='p-1.5 bg-green-700 rounded-full' />
-              <div>
-                <h3 className="text-xl font-bold text-foreground">Traveller's Choice</h3>
-                <p className="text-muted-foreground">2023 Best of the Best</p>
+            <div className="flex flex-col items-center text-center">
+              <Image src="/tripadvisor.svg" alt="TripAdvisor Logo" width={60} height={60} className='p-2 bg-green-700 rounded-full' />
+              <div className="flex mt-4">
+                {[...Array(5)].map((_, i) => (
+                  <Star key={i} className="w-6 h-6 text-green-500 fill-current" />
+                ))}
               </div>
+              <p className="mt-4 text-sm text-muted-foreground italic">"An absolute paradise for jewellery lovers. The craftsmanship is beyond compare."</p>
+              <p className="mt-2 text-sm font-semibold text-foreground">- Frequent Visitor</p>
             </div>
-            <div className="flex mt-4">
-              {[...Array(5)].map((_, i) => (
-                <Star key={i} className="w-6 h-6 text-green-500 fill-current" />
-              ))}
-            </div>
-            <p className="mt-4 text-sm text-muted-foreground italic">"An absolute paradise for jewellery lovers. The craftsmanship is beyond compare."</p>
-            <p className="mt-2 text-sm font-semibold text-foreground">- Frequent Visitor</p>
           </div>
         </div>
         <div className="grid grid-cols-2 sm:grid-cols-3 gap-8 md:gap-12">
