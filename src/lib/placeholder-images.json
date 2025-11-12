@@ -39,31 +39,31 @@
     {
       "id": "bespoke",
       "description": "custom ring",
-      "imageUrl": "/bespoke.jpg",
+      "imageUrl": "/1_result.webp",
       "imageHint": "custom ring"
     },
     {
       "id": "collections",
       "description": "gold necklace",
-      "imageUrl": "/collections.jpg",
+      "imageUrl": "/2_result.webp",
       "imageHint": "gold necklace"
     },
     {
       "id": "gems",
       "description": "diamonds gemstones",
-      "imageUrl": "/gems.jpg",
+      "imageUrl": "/3_result.webp",
       "imageHint": "diamonds gemstones"
     },
     {
       "id": "watches",
       "description": "luxury watch",
-      "imageUrl": "/watches.jpg",
+      "imageUrl": "/4_result.webp",
       "imageHint": "luxury watch"
     },
     {
       "id": "bullion",
       "description": "gold bullion",
-      "imageUrl": "/bullion.jpg",
+      "imageUrl": "/5_result.webp",
       "imageHint": "gold bullion"
     },
     {
