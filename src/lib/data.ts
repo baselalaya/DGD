@@ -7,8 +7,8 @@ export const goldRate = {
 export const heroSlides = [
   {
     id: 1,
-    title: 'Dubai Gold District',
-    subtitle: 'The world\'s most coveted treasure, right in the heart of the city.',
+    title: 'Discover the Legacy',
+    subtitle: 'Dubai Gold District / Explore one of Dubai’s most famous shopping experiences, where tradition meets today.',
     image: {
       id: "hero1",
       alt: 'A stunning showcase of intricate gold jewelry glistening under soft light.',
