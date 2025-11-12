@@ -1,6 +1,7 @@
 "use client";
 
-import { useFormState, useFormStatus } from 'react-dom';
+import { useActionState } from 'react';
+import { useFormStatus } from 'react-dom';
 import { useEffect, useRef } from 'react';
 import { ArrowRight, LoaderCircle } from 'lucide-react';
 import { useToast } from '@/hooks/use-toast';
@@ -24,7 +25,7 @@ function SubmitButton() {
 }
 
 export function NewsletterForm() {
-  const [state, formAction] = useFormState(subscribeNewsletter, initialState);
+  const [state, formAction] = useActionState(subscribeNewsletter, initialState);
   const { toast } = useToast();
   const formRef = useRef<HTMLFormElement>(null);
   const containerRef = useRef<HTMLDivElement>(null);
