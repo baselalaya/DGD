@@ -27,7 +27,7 @@ export function StatsStrip() {
         <div className="flex justify-center">
           <div className="bg-background/50 rounded-lg p-8 shadow-lg max-w-sm w-full border border-border">
             <div className="flex flex-col items-center text-center">
-              <Image src="/tripadvisor.svg" alt="TripAdvisor Logo" width={60} height={60} className='p-2 bg-green-700 rounded-full' />
+              <Image src="/tripadvisor.svg" alt="TripAdvisor Logo" width={200} height={150} className='p-2' />
               <div className="flex mt-4">
                 {[...Array(5)].map((_, i) => (
                   <Star key={i} className="w-6 h-6 text-green-500 fill-current" />

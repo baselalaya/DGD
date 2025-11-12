@@ -16,26 +16,6 @@ export const heroSlides = [
     },
     cta: 'Learn more',
   },
-  {
-    id: 2,
-    title: ['Unmatched Craftsmanship'],
-    subtitle: 'Witness the artistry of generations in every unique piece.',
-    image: {
-      id: "hero2",
-      alt: 'Close-up of a master craftsman meticulously working on a piece of gold jewelry.',
-    },
-    cta: 'Explore Bespoke',
-  },
-  {
-    id: 3,
-    title: ['A Legacy of Luxury'],
-    subtitle: 'From timeless classics to modern masterpieces.',
-    image: {
-      id: "hero3",
-      alt: 'Elegant display of gold necklaces and bracelets in a luxury store window.',
-    },
-    cta: 'View Collections',
-  },
 ];
 
 export const whatsOnCards = [
@@ -71,25 +51,7 @@ export const whatsOnCards = [
 export const shopCards = [
   {
     id: 1,
-    title: 'Bespoke Jewellery',
-    description: 'Create a one-of-a-kind piece that tells your story.',
-    image: {
-      id: "bespoke",
-      alt: 'A custom-designed diamond and gold ring being presented in a jewelry box.',
-    },
-  },
-  {
-    id: 2,
-    title: 'Exclusive Gold Collections',
-    description: 'Discover curated collections from the world\'s finest artisans.',
-    image: {
-      id: "collections",
-      alt: 'A mannequin adorned with a heavy, traditional gold necklace set.',
-    },
-  },
-  {
-    id: 3,
-    title: 'Diamonds & Gemstones',
+    title: 'DIAMONDS & GEMSTONES',
     description: 'Explore a dazzling array of the rarest and most brilliant stones.',
     image: {
       id: "gems",
@@ -97,8 +59,8 @@ export const shopCards = [
     },
   },
   {
-    id: 4,
-    title: 'Luxury Watches',
+    id: 2,
+    title: 'WATCH COLLECTIONS',
     description: 'Timepieces that are as beautiful as they are precise.',
     image: {
       id: "watches",
@@ -106,14 +68,32 @@ export const shopCards = [
     }
   },
   {
-    id: 5,
-    title: 'Gold Bullion',
-    description: 'Invest in the timeless value of pure gold bars and coins.',
+    id: 3,
+    title: 'GOLD WATCH COLLECTION',
+    description: 'Timepieces that are as beautiful as they are precise.',
     image: {
-      id: "bullion",
-      alt: 'A stack of gold bullion bars.'
+      id: "watches",
+      alt: 'A collection of luxury watches on display.'
     }
-  }
+  },
+  {
+    id: 4,
+    title: 'BESPOKE JEWELLERY',
+    description: 'Create a one-of-a-kind piece that tells your story.',
+    image: {
+      id: "bespoke",
+      alt: 'A custom-designed diamond and gold ring being presented in a jewelry box.',
+    },
+  },
+  {
+    id: 5,
+    title: 'EXCLUSIVE GOLD COLLECTIONS',
+    description: 'Discover curated collections from the world\'s finest artisans.',
+    image: {
+      id: "collections",
+      alt: 'A mannequin adorned with a heavy, traditional gold necklace set.',
+    },
+  },
 ];
 
 export const stats = [
