@@ -13,10 +13,9 @@ import { AnimatedDiv } from './components/AnimatedDiv';
 export default function Home() {
   return (
     <ClientWrapper>
+      <GoldTicker />
+      <Header />
       <main className="flex flex-col items-center overflow-x-hidden">
-        <GoldTicker />
-        <Header />
-        
         <AnimatedDiv custom={0} className="w-full">
           <HeroCarousel />
         </AnimatedDiv>
